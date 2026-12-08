@@ -1,0 +1,96 @@
+internal/tui/components/issuerow/issuerow_test.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 1-170
+docs/src/pages/schema/layout/issue.json.ts
+  s_6fa783500a0f11::t_4830dc2d6e8c12 119-132,143-145,157-159
+internal/config/testdata/global-config.golden.yml
+  s_6fa783500a0f11::t_4830dc2d6e8c12 76-79,87-92
+internal/tui/components/prview/prview.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 12,255-256,258-264,266-271,295-336
+  s_6fa783500a0f11::t_3d6f4652dff7c5 337
+internal/tui/common/issuetype_test.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 1-27
+internal/tui/common/labels.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 83,190-192
+internal/tui/components/prompt/prompt.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 6-7,18-28
+internal/tui/ui_test.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 1043,1053,1063,1104
+internal/tui/common/pills_test.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 1-43
+internal/data/prapi.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 101-106,156-159,307-317,319-329,331
+internal/tui/context/styles.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 212
+internal/tui/common/pills.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 1-31
+internal/tui/components/prview/checks.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 464,650
+internal/config/testdata/merged-config.golden.yml
+  s_6fa783500a0f11::t_4830dc2d6e8c12 67-70,78-83
+internal/tui/components/utils.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 11,27-29
+  s_6fa783500a0f11::t_3b5c9e194aa243 30-31
+internal/data/issueapi.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 33-69
+internal/tui/components/prview/pills_test.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 1-82
+internal/tui/components/table/table.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 348
+internal/tui/ui.go
+  s_6fa783500a0f11::t_1292401fc3e3f1 1127
+internal/tui/components/prrow/prrow.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 9,33-72,74,79-95,264,270-276,452,456,471,475
+docs/src/pages/schema/layout/pr.json.ts
+  s_6fa783500a0f11::t_4830dc2d6e8c12 154-167,200-213
+docs/src/content/docs/configuration/layout/issue.mdx
+  s_6fa783500a0f11::t_4830dc2d6e8c12 30-32,48,62-63,114-116,124-125,157-169,174,176,184
+docs/src/content/docs/configuration/layout/pr.mdx
+  s_6fa783500a0f11::t_4830dc2d6e8c12 31-32,35,53,57,182-192,197,201-206,255-268
+  s_6fa783500a0f11::t_1c8e1287d097cf 269
+internal/tui/components/issuessection/issuessection.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 172,211,243-247,250,255,273-274,276
+internal/tui/components/issueview/issueview.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 134-137,198-220
+  s_6fa783500a0f11::t_31eaf798dd6e31 221
+internal/tui/components/cmpcontroller/controller.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 47-50,389
+  s_6fa783500a0f11::t_1511e45a2e4ccc 390-392
+internal/tui/components/prssection/prssection.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 24-27,356-357,363,386-390,393,398,407-411,433,466-470,473,478,487-491
+internal/tui/components/issueview/pills_test.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 1-93
+internal/tui/components/section/section_test.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 462-463
+.github/workflows/sponsors.yml
+  s_6fa783500a0f11::t_4830dc2d6e8c12 16
+internal/tui/components/issuerow/issuerow.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 8,11,24,28,31,74-76,82-95,118-140,142-145,149-150
+internal/tui/components/prrow/prrow_test.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 9,18,318-474
+internal/tui/common/styles.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 20
+internal/tui/components/prview/checks_test.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 168-173,188-192,203-205,239-240,265-284,341-342,344,473-475,495-496,516-517
+internal/tui/common/issuetype.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 1-41
+internal/config/parser.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 166-167,181,398-403,415-423
+internal/tui/constants/constants.go
+  s_6fa783500a0f11::t_4830dc2d6e8c12 30-31,57-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "999d94648540700e0549699046b490808a0eb1de",
+  "prompts": {},
+  "sessions": {
+    "s_6fa783500a0f11": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a257b8-1a3b-7423-b036-497e2c9691e6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Roshan Bhatia <rshnbhatia@gmail.com>"
+    }
+  }
+}
