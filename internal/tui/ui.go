@@ -1124,7 +1124,7 @@ func (m *Model) View() tea.View {
 	if currSection != nil {
 		searchCmp := currSection.ViewCompletions()
 		if searchCmp != "" {
-			y := common.HeaderHeight + common.SearchHeight + 1
+			y := common.HeaderHeight + common.SearchHeight
 			if m.sidebar.IsOpen && m.ctx.PreviewPosition == "top" {
 				y += m.ctx.DynamicPreviewHeight + m.ctx.Styles.Sidebar.BorderWidth
 			}
