@@ -1,0 +1,55 @@
+.gitignore
+  s_6c739e7099a8fd::t_5af7a185bdb53d 16
+Taskfile.yaml
+  s_6c739e7099a8fd::t_005a88e007a6cc 124-125,127,131,139-161
+devbox.json
+  s_6c739e7099a8fd::t_22a4f2694dea6b 4-5,15-16,22-23
+devbox.lock
+  s_6c739e7099a8fd::t_b11d8e57f4a5f9 52-116
+docs/src/content/docs/configuration/layout/pr.mdx
+  s_6c739e7099a8fd::t_18ba4c0b2ca15b 36,59,80-82,276-285
+docs/src/pages/schema/layout/pr.json.ts
+  s_6c739e7099a8fd::t_99ecbae8d12de8 31-34,218-232
+go.mod
+  s_6c739e7099a8fd::t_ca6a0d48297eb0 3,7,14-15,37-38,42,44-46,52,57,69,77,79,99,104,107-108,110
+go.sum
+  s_6c739e7099a8fd::t_7dff49538d700b 5-6,15-18,37-38,43-44,49-50,53-56,61-62,71-72,87-88,127-128,163-164,169-170,235-236,247-248,256-257,263-264,269-270,273
+internal/config/parser.go
+  s_6c739e7099a8fd::t_61f4b7de6e8fe6 168,405-408
+internal/config/testdata/global-config.golden.yml
+  s_6c739e7099a8fd::t_ed437b2f3da8b0 80-82
+internal/config/testdata/merged-config.golden.yml
+  s_6c739e7099a8fd::t_c5a7424a6c40c7 71-73
+internal/data/prapi.go
+  s_6c739e7099a8fd::t_2717b1b566c00d 110-112,584,623
+internal/tui/components/prrow/prrow.go
+  s_6c739e7099a8fd::t_e5a69fa8569728 70-79,467,487
+internal/tui/components/prrow/prrow_test.go
+  s_6c739e7099a8fd::t_89655e6c881aeb 351-389
+internal/tui/components/prssection/prssection.go
+  s_6c739e7099a8fd::t_3a299b6b208a87 358,413-417,498-502
+internal/tui/testdata/enrichedPullRequest.json
+  s_6c739e7099a8fd::t_5875f6f435e820 1-478
+internal/tui/testdata/searchPullRequests.json
+  s_6c739e7099a8fd::t_fdc13730df31cf 6-7,9,12-224,228-435,438-782,785,787,790-792,796,803-805,809-816,819-823,827-831,833-839,841-869,872-882,885,890-892,895,900-903,906-907,912-914,917-920,928-930,934,946-948,950,952-954,957-961,965-1021,1023,1028-1030,1033,1038-1041,1044-1045,1050-1052,1055-1058,1066-1068,1072,1084-1086,1088,1090-1092,1095-1099,1103-1159,1161,1166-1168,1171,1176-1179,1182-1183,1188-1190,1193-1196,1204-1206,1210,1222-1223,1225-1226,1229,1234-1236,1239,1244-1247,1250-1251,1253,1255-1264,1269-1271,1274-1276,1280,1287,1290-1293,1296,1298-1300,1303-1305,1309-1361,1363,1368-1370,1373,1378-1381,1384
+internal/tui/ui_test.go
+  s_6c739e7099a8fd::t_85b60fefbd49de 5-6,9-10,17-19,41,45-148,162-220
+main_test.go
+  s_6c739e7099a8fd::t_394ae0a6837b63 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1de63058389e7d6319457ca8ebab29b8138e7036",
+  "prompts": {},
+  "sessions": {
+    "s_6c739e7099a8fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a251b6-2953-74b0-b343-a3b21a43d048",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Roshan Bhatia <rshnbhatia@gmail.com>"
+    }
+  }
+}
