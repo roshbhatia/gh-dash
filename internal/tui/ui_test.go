@@ -105,21 +105,19 @@ func TestSteepIssuesInitialQuery(t *testing.T) {
 
 func TestSteepRepoNameInFooter(t *testing.T) {
 	setupTest(t)
-	wd, err := os.Getwd()
-	if err != nil {
-		t.Fatal(err)
-	}
+	repoPath := path.Join(t.TempDir(), "example-repo")
+	require.NoError(t, os.Mkdir(repoPath, 0o755))
 
 	m := NewModel(
 		config.Location{
-			RepoPath:   path.Clean(path.Join(wd + "../../../")),
+			RepoPath:   repoPath,
 			ConfigFlag: "../config/testdata/test-config.yml",
 		},
 		Repositories{},
 	)
 	h := newSteepHarness(t, &m)
 
-	h.Wait(" gh-dash").Key("q")
+	h.Wait(" example-repo").Key("q")
 }
 
 func TestSteepPRSidebar(t *testing.T) {
