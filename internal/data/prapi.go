@@ -107,7 +107,9 @@ type LinkedIssues struct {
 }
 
 type LastCommitStatus struct {
-	Nodes []struct {
+	// TotalCount is the number of commits in the PR.
+	TotalCount int
+	Nodes      []struct {
 		Commit struct {
 			StatusCheckRollup struct {
 				State graphql.String
@@ -579,6 +581,7 @@ func FetchPullRequests(query string, limit int, pageInfo *PageInfo) (PullRequest
 	log.Debug("Fetching PRs", "query", query, "limit", limit, "endCursor", endCursor)
 	err = client.Query("SearchPullRequests", &queryResult, variables)
 	if err != nil {
+		log.Error("failed fetching PRs", "err", err)
 		return PullRequestsResponse{}, err
 	}
 	log.Info("Successfully fetched PRs", "count", queryResult.Search.IssueCount)
@@ -617,7 +620,7 @@ func FetchPullRequest(prUrl string) (EnrichedPullRequestData, error) {
 		"url": githubv4.URI{URL: parsedUrl},
 	}
 	log.Debug("Fetching PR", "url", prUrl)
-	err = client.Query("FetchPullRequest", &queryResult, variables)
+	err = client.Query("FetchEnrichedPullRequest", &queryResult, variables)
 	if err != nil {
 		return EnrichedPullRequestData{}, err
 	}
